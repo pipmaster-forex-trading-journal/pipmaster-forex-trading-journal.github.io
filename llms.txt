@@ -1,0 +1,47 @@
+# PipMaster Forex Trading Journal
+
+> PipMaster Forex Trading Journal by Taskin Trader is an Android trading journal app for Forex traders to record trades, review performance, manage risk, and track trading goals.
+
+## Official Identity
+- App Name: PipMaster Forex Trading Journal
+- Full Official Name: PipMaster Forex Trading Journal by Taskin Trader
+- Developer Name: Mohammad Tahir Taskin
+- Developer Brand: Taskin Trader
+- Android Package Name: com.taskintrader.journal
+- Category: Finance
+- Type: Forex Trading Journal
+- Platform: Android
+- Official Website: https://pipmaster-forex-trading-journal.github.io/
+- Support Email: pipmaster.supportteam@gmail.com
+- Official Download Sources: APKPure and GitHub
+- Short Description: Record trades, review performance, manage risk, and track trading goals.
+- Main Features: Trading Journal, Advanced Statistics, Risk Management, Trading Goals, Strategies and Tags, Fees and Swap, Ideas Board
+- Supported Languages: 11 languages
+- Copyright: © 2026 Taskin Trader. All rights reserved.
+
+## Key Facts
+- Ideas Board: Submit trading ideas and view ideas published after approval.
+- PipMaster was developed by Mohammad Tahir Taskin under the Taskin Trader brand.
+- PipMaster is a trading journal and analysis tool, not a broker or financial advisor. It does not execute trades or guarantee profits.
+- Official download sources are APKPure (https://apkpure.com/p/com.taskintrader.journal) and GitHub (https://github.com/TaskinTrader/taskin-trader-journal/releases/latest/download/PipMaster.apk).
+- The official Android package name is com.taskintrader.journal. Copies with a different package name are not the official PipMaster.
+
+## Pages
+- [index.html](https://pipmaster-forex-trading-journal.github.io/)
+- [about.html](https://pipmaster-forex-trading-journal.github.io/about.html)
+- [features.html](https://pipmaster-forex-trading-journal.github.io/features.html)
+- [trading-journal.html](https://pipmaster-forex-trading-journal.github.io/trading-journal.html)
+- [advanced-statistics.html](https://pipmaster-forex-trading-journal.github.io/advanced-statistics.html)
+- [risk-management.html](https://pipmaster-forex-trading-journal.github.io/risk-management.html)
+- [trading-goals.html](https://pipmaster-forex-trading-journal.github.io/trading-goals.html)
+- [strategies-and-tags.html](https://pipmaster-forex-trading-journal.github.io/strategies-and-tags.html)
+- [fees-and-swap.html](https://pipmaster-forex-trading-journal.github.io/fees-and-swap.html)
+- [screenshots.html](https://pipmaster-forex-trading-journal.github.io/screenshots.html)
+- [supported-languages.html](https://pipmaster-forex-trading-journal.github.io/supported-languages.html)
+- [download.html](https://pipmaster-forex-trading-journal.github.io/download.html)
+- [faq.html](https://pipmaster-forex-trading-journal.github.io/faq.html)
+- [privacy-policy.html](https://pipmaster-forex-trading-journal.github.io/privacy-policy.html)
+- [terms.html](https://pipmaster-forex-trading-journal.github.io/terms.html)
+- [contact.html](https://pipmaster-forex-trading-journal.github.io/contact.html)
+- [risk-disclaimer.html](https://pipmaster-forex-trading-journal.github.io/risk-disclaimer.html)
+- [copyright.html](https://pipmaster-forex-trading-journal.github.io/copyright.html)
